@@ -1,54 +1,57 @@
-# Hi there, I'm Hemant Kaushal 👋
+# Hemant Kaushal
 
-### 🛡️ Cybersecurity Engineer | SOC Analyst | Security Tooling Developer
+**Cybersecurity engineer focused on detection engineering, SOC operations, and application security.**
 
-Passionate about building real-time threat detection systems, automated SOC telemetry pipelines, and breach intelligence platforms. Driven by offensive security insights and defensive engineering.
+I build tools that turn raw telemetry into clear security decisions. My work covers SIGMA-based threat detection, SIEM query generation, forensic evidence export, Android application security review, and security dashboards.
 
----
-
-### 🚀 Featured Projects
-
-* 🛡️ **[soc-telemetry-detection-lab](https://github.com/kaushalhemant/soc-telemetry-detection-lab)**  
-  Real-time SOC detection engine evaluating live telemetry against SIGMA rules, with stateful sliding-window threshold correlation, MITRE ATT&CK-mapped attack simulation, and automated export to Splunk SPL & Elastic query languages.
-
-* ⚡ **[cyberguard12](https://github.com/kaushalhemant/cyberguard12)**  
-  Breach intelligence & threat monitoring platform for real-time risk assessment, asset monitoring, and threat intelligence aggregation, built with Next.js, TypeScript, and Supabase.
+Open to SOC analyst, detection engineering, and application security roles.
 
 ---
 
-### 💻 Technical Stack & Tools
+## Featured projects
 
-#### 🔒 Security Operations & Threat Hunting
-![SIGMA](https://img.shields.io/badge/SIGMA_Rules-FF6F00?style=for-the-badge&logo=sigma&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-RED?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6600?style=for-the-badge&logo=burpsuite&logoColor=white)
+### [SOC Telemetry Detection Lab](https://github.com/kaushalhemant/soc-telemetry-detection-lab) · [Live dashboard](https://soc-telemetry-detection-lab.vercel.app)
 
-#### 🛠️ Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+Real-time detection engineering lab that evaluates host, network, and proxy telemetry against SIGMA YAML rules.
+
+- Single-event matching plus stateful sliding-window correlation for multi-stage attacks
+- 16 SIGMA rules covering brute force, privilege escalation, lateral movement, LSASS access, Kerberoasting, DNS tunnelling, and more, mapped to MITRE ATT&CK
+- Detection metrics (precision, recall, false positive rate, MTTD) measured against ground-truth scenarios
+- Exports to Splunk SPL and Elastic KQL, MITRE ATT&CK Navigator layers, Wireshark PCAP, and Burp Suite requests
+- Windows Sysmon ingest, alert triage workflow, FastAPI backend, Docker, automated tests
+
+`Python` · `FastAPI` · `SIGMA` · `MITRE ATT&CK` · `Sysmon` · `Wireshark` · `Burp Suite`
+
+### [CyberGuard](https://github.com/kaushalhemant/cyberguard) · [Live app](https://cyberguard-omega.vercel.app)
+
+Breach intelligence and threat monitoring platform for real-time risk assessment, asset monitoring, and threat intelligence aggregation.
+
+`Next.js` · `TypeScript` · `Supabase`
+
+### [Android Security Research Lab](https://github.com/kaushalhemant/android-security-research-lab)
+
+Python tooling for Android security assessment: normalising MobSF findings, reviewing results, and generating assessment reports.
+
+`Python` · `MobSF` · `AppSec`
+
+### [Quant Feed Handler](https://github.com/kaushalhemant/Quant-Feed-Handler) · [Live web demo](https://quant-feed-handler.vercel.app/web/index.html)
+
+Low-latency market data feed handler and Level 2 limit order book engine in C++, built for high-throughput trading systems with cache-aware data structures.
+
+`C++` · `Low latency` · `Order book`
 
 ---
 
-### 📊 GitHub Statistics
+## Skills
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaushalhemant&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushalhemant&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
-</p>
+**Detection and security operations**  
+SIGMA rule authoring, MITRE ATT&CK mapping, SIEM query translation (Splunk SPL, Elastic KQL), log and telemetry analysis, alert triage, Wireshark, Burp Suite, MobSF
+
+**Engineering**  
+Python, FastAPI, C++, TypeScript, Next.js, React, Supabase, Docker, Linux, Git
 
 ---
 
-### 📫 Connect With Me
+## Contact
 
-* 💼 **LinkedIn**: [linkedin.com/in/hemant-kaushal](https://www.linkedin.com/in/hemant-kaushal)
-* 📧 **Email**: [hemuh877@gmail.com](mailto:hemuh877@gmail.com)
-
+[LinkedIn](https://www.linkedin.com/in/hemant-kaushal) · [Email](mailto:hemuh877@gmail.com)
