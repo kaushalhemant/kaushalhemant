@@ -1,54 +1,65 @@
 # Hemant Kaushal
 
-**Cybersecurity engineer focused on detection engineering, SOC operations, and application security.**
+**Cybersecurity student (B.Tech) · Detection engineering · SOC operations · Application security**
 
-I build tools that turn raw telemetry into clear security decisions. My work covers SIGMA-based threat detection, SIEM query generation, forensic evidence export, Android application security review, and security dashboards.
+I build security tools and test them against real attack data. My work covers SIGMA threat detection, SIEM query translation, breach intelligence, and Android security review.
 
-Open to SOC analyst, detection engineering, and application security roles.
+**Open to:** SOC Analyst, Detection Engineering, and Application Security roles and internships.
+
+[LinkedIn](https://www.linkedin.com/in/hemant-kaushal) · [Email](mailto:hemuh877@gmail.com)
 
 ---
 
 ## Featured projects
 
-### [SOC Telemetry Detection Lab](https://github.com/kaushalhemant/soc-telemetry-detection-lab) · [Live dashboard](https://soc-telemetry-detection-lab.vercel.app)
+### SOC Telemetry Detection Lab · [Code](https://github.com/kaushalhemant/soc-telemetry-detection-lab) · [Live dashboard](https://soc-telemetry-detection-lab.vercel.app)
 
-Real-time detection engineering lab that evaluates host, network, and proxy telemetry against SIGMA YAML rules.
+A detection lab that checks live host, network, and proxy logs against 16 SIGMA rules.
 
-- Single-event matching plus stateful sliding-window correlation for multi-stage attacks
-- 16 SIGMA rules covering brute force, privilege escalation, lateral movement, LSASS access, Kerberoasting, DNS tunnelling, and more, mapped to MITRE ATT&CK
-- Detection metrics (precision, recall, false positive rate, MTTD) measured against ground-truth scenarios
-- Exports to Splunk SPL and Elastic KQL, MITRE ATT&CK Navigator layers, Wireshark PCAP, and Burp Suite requests
-- Windows Sysmon ingest, alert triage workflow, FastAPI backend, Docker, automated tests
+- Finds single suspicious events and multi-step attacks (brute force, privilege escalation, lateral movement, DNS tunneling) with time-window correlation.
+- Maps each detection to MITRE ATT&CK and generates Splunk SPL and Elastic KQL queries.
+- Measures detection quality with a ground-truth test suite: precision, recall, false positive rate, and MTTD.
+- Exports real PCAP files for Wireshark and imports Burp Suite XML history.
+- Automated tests cover rule matching, metrics, and exporters.
 
-`Python` · `FastAPI` · `SIGMA` · `MITRE ATT&CK` · `Sysmon` · `Wireshark` · `Burp Suite`
+`Python` · `FastAPI` · `SIGMA` · `MITRE ATT&CK` · `Docker`
 
-### [CyberGuard](https://github.com/kaushalhemant/cyberguard) · [Live app](https://cyberguard-omega.vercel.app)
+### CyberGuard · [Code](https://github.com/kaushalhemant/cyberguard) · [Live app](https://cyberguard-omega.vercel.app)
 
-Breach intelligence and threat monitoring platform for real-time risk assessment, asset monitoring, and threat intelligence aggregation.
+A breach intelligence and threat monitoring platform for checking real exposure.
 
-`Next.js` · `TypeScript` · `Supabase`
+- Email breach checks, CVE lookup through NIST NVD, URL and domain scanning, and malware hash lookup through VirusTotal.
+- SSRF protection that blocks private IP ranges, localhost, and cloud metadata addresses.
+- Risk scoring, incident management, PDF reports, and a Supabase schema with row-level security.
+- Runs in demo mode without paid API keys.
 
-### [Android Security Research Lab](https://github.com/kaushalhemant/android-security-research-lab)
+`TypeScript` · `React` · `Express` · `Supabase`
 
-Python tooling for Android security assessment: normalising MobSF findings, reviewing results, and generating assessment reports.
+### Android Security Research Lab · [Code](https://github.com/kaushalhemant/android-security-research-lab)
+
+Python tooling for Android security reviews.
+
+- Normalizes MobSF scan findings and generates assessment reports.
 
 `Python` · `MobSF` · `AppSec`
 
-### [Quant Feed Handler](https://github.com/kaushalhemant/Quant-Feed-Handler) · [Live web demo](https://quant-feed-handler.vercel.app/web/index.html)
+---
 
-Low-latency market data feed handler and Level 2 limit order book engine in C++, built for high-throughput trading systems with cache-aware data structures.
+## Also on GitHub
 
-`C++` · `Low latency` · `Order book`
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Quant Feed Handler](https://github.com/kaushalhemant/Quant-Feed-Handler) | Low-latency market data feed handler and Level 2 order book engine | C++ |
+| [PayLoop](https://github.com/kaushalhemant/payloop) | Late-invoice recovery tool for freelancers and agencies | Next.js, TypeScript, Stripe |
+| [Movie Ticket Booking](https://github.com/kaushalhemant/System-design-) | Backend system design practice project | C++ |
 
 ---
 
 ## Skills
 
-**Detection and security operations**  
-SIGMA rule authoring, MITRE ATT&CK mapping, SIEM query translation (Splunk SPL, Elastic KQL), log and telemetry analysis, alert triage, Wireshark, Burp Suite, MobSF
+**Detection and SOC:** SIGMA rule authoring, MITRE ATT&CK mapping, Splunk SPL, Elastic KQL, alert triage, Wireshark, Burp Suite, MobSF, Sysmon
 
-**Engineering**  
-Python, FastAPI, C++, TypeScript, Next.js, React, Supabase, Docker, Linux, Git
+**Engineering:** Python, FastAPI, C++, TypeScript, Next.js, React, Supabase, Docker, Linux, Git
 
 ---
 
